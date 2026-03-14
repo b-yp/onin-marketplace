@@ -1,0 +1,15 @@
+{
+  "id": "byper.pomodoro.onin",
+  "title": "Pomodoro",
+  "description": "A pomodoro plugin running on Onin",
+  "author": "b-yp",
+  "repository": "b-yp/onin-pomodoro",
+  "icon": "icon.png",
+  "category": "productivity",
+  "keywords": [
+    "番茄钟",
+    "工具",
+    "效率"
+  ],
+  "license": "MIT"
+}
