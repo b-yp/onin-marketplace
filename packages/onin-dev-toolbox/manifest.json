@@ -1,0 +1,10 @@
+{
+  "id": "byper.dev-toolbox.onin",
+  "title": "Dev Toolbox",
+  "description": "A dev toolbox plugin running on Onin",
+  "author": "b-yp",
+  "repository": "b-yp/onin-dev-toolbox",
+  "icon": "icon.svg",
+  "category": "productivity",
+  "keywords": ["开发", "工具", "效率"]
+}
